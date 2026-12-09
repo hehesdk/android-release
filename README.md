@@ -22,7 +22,7 @@ dependencyResolutionManagement {
 
 ## Dependencies
 
-Replace `VERSION` with a git tag (e.g. `0.2.4`).
+Replace `VERSION` with a git tag (current latest: `0.2.10`).
 
 ```kotlin
 // Core SDK (required)
